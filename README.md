@@ -27,8 +27,7 @@ The scraper extracts the following data points:
     ```pip install beautifulsoup4 requests pandas```
 
 4. Run the script:
-    ```bash
-    python flipkart_single_page_products.py```
+    ```bash python flipkart_single_page_products.py```
 
 
 📂 Output Format
